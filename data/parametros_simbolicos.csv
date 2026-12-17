@@ -1,0 +1,32 @@
+variable,simbolo_latex,unidad_si_o_adim,estado_evidencia,valor_o_rango_simbolico,notas
+D,D,Hz,HECHO,3.47e9,Desdoblamiento axial ZFS del defecto V_B^- en h-BN
+E,E,Hz,HECHO,0..200e6,Desdoblamiento transversal por strain o campo electrico local
+gamma_e,\gamma_e,Hz*T^-1,HECHO,28e9,Razon giromagnetica electronica
+T_1,T_1,s,HECHO,10e-6..100e-6,Tiempo de relajacion longitudinal tipico en h-BN
+T_2_star,T_2^*,s,HECHO,1e-6..10e-6,Tiempo de decoherencia libre sin refocalizacion
+T_2_CPMG,T_2^{\text{CPMG}},s,MODELO,>200e-6,Coherencia extendida simulada con secuencia CPMG (n=32)
+B_opt_h11B15N,B_{\text{opt}}(h^{11}\text{B}^{15}\text{N}),T,MODELO,0.18..0.35,Ventana de campo magnetico propuesta en h11B15N (arXiv:2505.03292)
+Q_cavidad_hphp,Q_{\text{cav}},1,MODELO,600,Factor de calidad teorico de nanocavidad hiperbolica de h-BN (arXiv:2611.06240)
+V_eff_norm,|V_{\text{eff}}|/\lambda^3,1,MODELO,1e-7,Volumen modal efectivo normalizado en nanocavidad HPhP (arXiv:2611.06240)
+mu_vib,\mu_{\text{vib}},C*m,MODELO,3.33564e-30,Momento dipolar vibracional de referencia (~1 D) para acoplamiento fuerte (arXiv:2611.06240)
+A_k,\mathbf{A}_k,Hz,NO_CONFIRMADO,NO_CONFIRMADO,Tensor hiperfino del bano nuclear (11B/14N)
+d_hbn,d,m,NO_CONFIRMADO,NO_CONFIRMADO,Espesor de la lamina de h-BN para HPhP
+eps_zz,\varepsilon_{zz},1,NO_CONFIRMADO,NO_CONFIRMADO,Permitividad relativa axial compleja de h-BN
+eps_xx,\varepsilon_{xx},1,NO_CONFIRMADO,NO_CONFIRMADO,Permitividad relativa planar compleja de h-BN
+eps_eff,\varepsilon_{\text{eff}},1,NO_CONFIRMADO,NO_CONFIRMADO,Permitividad efectiva compleja del entorno
+g_hphp,g,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Tasa de acoplamiento espin-polariton
+gamma_dec,\Gamma_{\text{dec}},s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Tasa de decoherencia efectiva en acoplamiento HPhP
+delta_b_10b,\Delta B_{\text{local}}(^{10}\text{B}),T,NO_CONFIRMADO,NO_CONFIRMADO,Perturbacion magnetica local de 10B en BNCT++
+concentracion_especie,c_i,mol*m^-3,MODELO,simbolico,Concentracion molar de especie quimica i
+difusividad,D_i,m^2*s^-1,MODELO,simbolico,Coeficiente de difusion efectiva
+constante_cinetica,k_r,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Primer orden (s^-1); orden n requiere (mol*m^-3)^(1-n)*s^-1
+temperatura_local,T_{\text{loc}},K,NO_CONFIRMADO,NO_CONFIRMADO,Temperatura en la interfaz nanoestructurada
+campo_electrico_local,E_{\text{loc}},V*m^-1,MODELO,simbolico,Campo confinado en metamaterial
+senal_logaritmica,S_{\log},1,MODELO,simbolico,Salida normalizada en escala log10
+concentracion_analito,c_a,mol*m^-3,NO_CONFIRMADO,NO_CONFIRMADO,Concentracion objetivo en biosensor
+limite_deteccion,LOD,mol*m^-3,NO_CONFIRMADO,NO_CONFIRMADO,Pendiente de calibracion experimental
+w1,w_1,1,NO_CONFIRMADO,NO_CONFIRMADO,Peso adimensional de contraste ODMR en recompensa RL
+w2,w_2,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Peso de coherencia T2 en recompensa RL
+w3,w_3,1,NO_CONFIRMADO,NO_CONFIRMADO,Peso adimensional de coherencia de valle en recompensa RL
+lambda_reg,\lambda,1,NO_CONFIRMADO,NO_CONFIRMADO,Penalizacion adimensional de coste en recompensa RL
+numero_cubits,n_q,1,NO_CONFIRMADO,NO_CONFIRMADO,Numero de cubits utiles del backend fisico
