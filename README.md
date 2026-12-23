@@ -47,3 +47,7 @@ git commit -m "feat: Q-MATRIX v4 con parametros SI, arXiv y auditoria PASS"
 git remote add origin https://github.com/<tu-usuario>/<tu-repositorio>.git
 git push -u origin main
 ```
+
+## Autoría
+
+Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA (ORCID: [0000-0001-8601-1963](https://orcid.org/0000-0001-8601-1963)).
