@@ -5,7 +5,10 @@ version: "0.1.0"
 date-released: "2026-12-16"
 type: software
 authors:
-  - alias: "Autor Principal"
+  - family-names: "López Paz"
+    given-names: "Lázaro"
+    orcid: "https://orcid.org/0000-0001-8601-1963"
+    affiliation: "Investigador independiente, El Prat de Llobregat, Barcelona, España"
 license: "MIT"
 keywords:
   - quantum-computing
